@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Sushi Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-fish"></i> Sushi Bar</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                    <li><a href="tel:+79123456789" class="btn-order">Заказать</a></li>
+                </ul>
+            </nav>
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Контакты</h1>
+        
+        <div class="contact-info">
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Адрес</h3>
+                <p>г. Москва, ул. Сушильная, дом 15</p>
+                <p>Метро "Сушильная", выход №4</p>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Телефоны</h3>
+                <p>Заказ и доставка: <strong>+7 (123) 456-78-90</strong></p>
+                <p>Бронирование: <strong>+7 (123) 456-78-91</strong></p>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-clock"></i>
+                <h3>Часы работы</h3>
+                <p>Пн-Чт: 10:00-23:00</p>
+                <p>Пт-Сб: 10:00-02:00</p>
+                <p>Вс: 11:00-23:00</p>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Доставка</h3>
+                <p>Бесплатно при заказе от 1500₽</p>
+                <p>Время доставки: до 60 минут</p>
+            </div>
+        </div>
+
+        <div class="map-section">
+            <h2>Мы на карте</h2>
+            <div class="map">
+                <img src="images/restaurant.jpg" alt="Наш ресторан">
+                <div class="map-overlay">
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Сушильная, 15</p>
+                    <a href="https://yandex.ru/maps" target="_blank" class="btn">Построить маршрут</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Обратная связь</h2>
+            <form id="feedback">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Ваше сообщение" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-block">
+                    <h3>Sushi Bar</h3>
+                    <p>Лучшие суши в городе с 2010 года</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Сушильная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Часы работы</h3>
+                    <p>Пн-Чт: 10:00-23:00</p>
+                    <p>Пт-Сб: 10:00-02:00</p>
+                    <p>Вс: 11:00-23:00</p>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Sushi Bar. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Мобильное меню
+        document.querySelector('.menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('show');
+        });
+
+        // Форма обратной связи
+        document.getElementById('feedback').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Ваше сообщение отправлено.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

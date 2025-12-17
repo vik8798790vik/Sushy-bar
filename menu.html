@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - Sushi Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-fish"></i> Sushi Bar</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html" class="active">Меню</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="tel:+79123456789" class="btn-order">Заказать</a></li>
+                </ul>
+            </nav>
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Наше меню</h1>
+        
+        <div class="menu-categories">
+            <button class="cat-btn active" data-cat="all">Все</button>
+            <button class="cat-btn" data-cat="rolls">Роллы</button>
+            <button class="cat-btn" data-cat="sushi">Суши</button>
+            <button class="cat-btn" data-cat="sets">Сеты</button>
+            <button class="cat-btn" data-cat="hot">Горячие блюда</button>
+        </div>
+
+        <div class="menu-items">
+            <!-- Роллы -->
+            <div class="menu-category" id="rolls">
+                <h2>Роллы</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="images/maki.jpg" alt="Филадельфия">
+                        <div class="item-info">
+                            <h3>Филадельфия</h3>
+                            <p>Лосось, сливочный сыр, огурец, авокадо</p>
+                            <div class="item-meta">
+                                <span>250 г</span>
+                                <span class="price">450 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/k1.jpg" alt="Калифорния">
+                        <div class="item-info">
+                            <h3>Калифорния</h3>
+                            <p>Краб, авокадо, огурец, икра масаго</p>
+                            <div class="item-meta">
+                                <span>240 г</span>
+                                <span class="price">420 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Суши -->
+            <div class="menu-category" id="sushi">
+                <h2>Суши (Нигири)</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="images/nigiri.jpg" alt="Нигири с лососем">
+                        <div class="item-info">
+                            <h3>Нигири с лососем</h3>
+                            <p>Свежий норвежский лосось</p>
+                            <div class="item-meta">
+                                <span>2 шт</span>
+                                <span class="price">350 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/n1.webp" alt="Нигири с тунцом">
+                        <div class="item-info">
+                            <h3>Нигири с тунцом</h3>
+                            <p>Тунец голубой плавник</p>
+                            <div class="item-meta">
+                                <span>2 шт</span>
+                                <span class="price">380 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Сеты -->
+            <div class="menu-category" id="sets">
+                <h2>Сеты</h2>
+                <div class="menu-grid">
+                    <div class="menu-item featured">
+                        <div class="badge">Хит</div>
+                        <img src="images/s2.jpg" alt="Сет Мастер">
+                        <div class="item-info">
+                            <h3>Сет "Мастер"</h3>
+                            <p>24 кусочка: Филадельфия, Калифорния, ролл с лососем</p>
+                            <div class="item-meta">
+                                <span>800 г</span>
+                                <span class="price">1290 ₽</span>
+                                <span class="old-price">1500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-block">
+                    <h3>Sushi Bar</h3>
+                    <p>Лучшие суши в городе с 2010 года</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Сушильная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Часы работы</h3>
+                    <p>Пн-Чт: 10:00-23:00</p>
+                    <p>Пт-Сб: 10:00-02:00</p>
+                    <p>Вс: 11:00-23:00</p>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Sushi Bar. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Мобильное меню
+        document.querySelector('.menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('show');
+        });
+
+        // Фильтрация меню
+        document.querySelectorAll('.cat-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Убрать активный класс у всех кнопок
+                document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+                // Добавить активный класс текущей кнопке
+                this.classList.add('active');
+                
+                const category = this.getAttribute('data-cat');
+                
+                // Показать/скрыть категории
+                document.querySelectorAll('.menu-category').forEach(cat => {
+                    if (category === 'all' || cat.id === category) {
+                        cat.style.display = 'block';
+                    } else {
+                        cat.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

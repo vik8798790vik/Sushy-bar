@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushi Bar - Лучшие суши в городе</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-fish"></i> Sushi Bar</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="tel:+79123456789" class="btn-order">Заказать</a></li>
+                </ul>
+            </nav>
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Баннер -->
+    <section class="banner">
+        <div class="container">
+            <h2>Настоящие японские суши</h2>
+            <p>Свежайшие ингредиенты, традиционные рецепты</p>
+            <a href="menu.html" class="btn">Посмотреть меню</a>
+        </div>
+    </section>
+    <section class="simple-slider">
+    <div class="slider-container">
+        <div class="slides">
+            <div class="slide active">
+                <img src="images/b6.jpg" alt="Суши 1">
+                <div class="slide-text">
+                    <h2>Свежайшие суши</h2>
+                    <p>Готовим из рыбы ежедневной доставки</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/b7.avif" alt="Суши 2">
+                <div class="slide-text">
+                    <h2>Авторские роллы</h2>
+                    <p>Уникальные рецепты от шеф-поваров</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/b8.avif" alt="Суши 3">
+                <div class="slide-text">
+                    <h2>Японские деликатесы</h2>
+                    <p>Сашими, темпура и другие блюда</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Кнопки навигации -->
+        <button class="slider-prev">‹</button>
+        <button class="slider-next">›</button>
+        
+        <!-- Точки -->
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+</section>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Популярные блюда -->
+        <section class="popular">
+            <h2>Популярные блюда</h2>
+            <div class="dishes">
+                <div class="dish">
+                    <img src="images/nigiri.jpg" alt="Нигири с лососем">
+                    <h3>Нигири с лососем</h3>
+                    <p>Свежий норвежский лосось на рисе</p>
+                    <span class="price">350 ₽</span>
+                </div>
+                <div class="dish">
+                    <img src="images/maki.jpg" alt="Роллы Филадельфия">
+                    <h3>Филадельфия</h3>
+                    <p>Лосось, сливочный сыр, огурец</p>
+                    <span class="price">450 ₽</span>
+                </div>
+                <div class="dish">
+                    <img src="images/sashimi.jpg" alt="Сашими">
+                    <h3>Сашими ассорти</h3>
+                    <p>Тунец, лосось, морской окунь</p>
+                    <span class="price">650 ₽</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section class="about">
+            <div class="about-text">
+                <h2>О нашем ресторане</h2>
+                <p>Мы готовим суши по традиционным японским рецептам с 2010 года. Используем только свежие продукты от проверенных поставщиков.</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Рыба ежедневной доставки</li>
+                    <li><i class="fas fa-check"></i> Рис сорта Нишики</li>
+                    <li><i class="fas fa-check"></i> Настоящий соевый соус</li>
+                    <li><i class="fas fa-check"></i> Опытные суши-мастера</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="images/sb.jpg" alt="Наш ресторан">
+            </div>
+        </section>
+
+        <!-- Акции -->
+        <section class="promo">
+            <h2>Акции недели</h2>
+            <div class="promo-cards">
+                <div class="promo-card">
+                    <div class="promo-badge">-20%</div>
+                    <h3>Скидка на первый заказ</h3>
+                    <p>При заказе через сайт скидка 20%</p>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-badge">Бесплатно</div>
+                    <h3>Доставка за 60 минут</h3>
+                    <p>Бесплатная доставка при заказе от 1500₽</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-block">
+                    <h3>Sushi Bar</h3>
+                    <p>Лучшие суши в городе с 2010 года</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Сушильная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                </div>
+                <div class="footer-block">
+                    <h3>Часы работы</h3>
+                    <p>Пн-Чт: 10:00-23:00</p>
+                    <p>Пт-Сб: 10:00-02:00</p>
+                    <p>Вс: 11:00-23:00</p>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Sushi Bar. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Простой JavaScript для мобильного меню
+        document.querySelector('.menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('show');
+        });
+    </script>
+    <script>
+    // Простой слайдер
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const prevBtn = document.querySelector('.slider-prev');
+    const nextBtn = document.querySelector('.slider-next');
+    let currentSlide = 0;
+    
+    function showSlide(n) {
+        // Скрыть все слайды
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+        
+        // Корректируем индекс если вышли за границы
+        if (n >= slides.length) currentSlide = 0;
+        if (n < 0) currentSlide = slides.length - 1;
+        
+        // Показываем текущий слайд
+        slides[currentSlide].classList.add('active');
+        dots[currentSlide].classList.add('active');
+        
+        // Перемещаем слайды
+        document.querySelector('.slides').style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+    
+    // Следующий слайд
+    nextBtn.addEventListener('click', () => {
+        currentSlide++;
+        showSlide(currentSlide);
+    });
+    
+    // Предыдущий слайд
+    prevBtn.addEventListener('click', () => {
+        currentSlide--;
+        showSlide(currentSlide);
+    });
+    
+    // Клик по точкам
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            currentSlide = index;
+            showSlide(currentSlide);
+        });
+    });
+    
+    // Автопрокрутка
+    setInterval(() => {
+        currentSlide++;
+        showSlide(currentSlide);
+    }, 5000);
+    
+    // Инициализация
+    showSlide(currentSlide);
+</script>
+</body>
+</html>
